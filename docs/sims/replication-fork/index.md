@@ -1,9 +1,9 @@
 ---
 title: DNA Replication Fork Explorer
 description: Interactive diagram overlay MicroSim showing the enzymes and structures at the DNA replication fork, with Explore and Quiz modes.
-image: /sims/replication-fork/replication-fork.png
-og:image: /sims/replication-fork/replication-fork.png
-twitter:image: /sims/replication-fork/replication-fork.png
+image: sims/replication-fork/replication-fork.png
+og:image: sims/replication-fork/replication-fork.png
+twitter:image: sims/replication-fork/replication-fork.png
 social:
    cards: false
 quality_score: 5

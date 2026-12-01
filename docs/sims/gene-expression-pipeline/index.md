@@ -1,9 +1,9 @@
 ---
 title: Gene Expression Pipeline
 description: Step-through visualization of eukaryotic gene expression from DNA through transcription, mRNA processing, nuclear export, and translation to a polypeptide chain, with prokaryote comparison toggle.
-image: /sims/gene-expression-pipeline/gene-expression-pipeline.png
-og:image: /sims/gene-expression-pipeline/gene-expression-pipeline.png
-twitter:image: /sims/gene-expression-pipeline/gene-expression-pipeline.png
+image: sims/gene-expression-pipeline/gene-expression-pipeline.png
+og:image: sims/gene-expression-pipeline/gene-expression-pipeline.png
+twitter:image: sims/gene-expression-pipeline/gene-expression-pipeline.png
 social:
    cards: false
 quality_score: 0

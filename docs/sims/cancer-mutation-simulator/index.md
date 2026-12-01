@@ -1,9 +1,9 @@
 ---
 title: Cancer Mutation Simulator
 description: Interactive p5.js MicroSim demonstrating how accumulating mutations in proto-oncogenes and tumor suppressor genes progressively disrupt cell cycle control, leading to cancer.
-image: /sims/cancer-mutation-simulator/cancer-mutation-simulator.png
-og:image: /sims/cancer-mutation-simulator/cancer-mutation-simulator.png
-twitter:image: /sims/cancer-mutation-simulator/cancer-mutation-simulator.png
+image: sims/cancer-mutation-simulator/cancer-mutation-simulator.png
+og:image: sims/cancer-mutation-simulator/cancer-mutation-simulator.png
+twitter:image: sims/cancer-mutation-simulator/cancer-mutation-simulator.png
 social:
    cards: false
 quality_score: 0

@@ -2,6 +2,8 @@
 title: Learning Graph for Biology
 description: A directed learning graph for 380 concepts in a college placement Biology course including 780 learning dependency relationships.
 image: sims/graph-viewer/graph-viewer.png
+social:
+  cards: false
 og:image: sims/graph-viewer/graph-viewer.png
 ---
 # Learning Graph Viewer for Biology

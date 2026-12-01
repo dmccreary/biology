@@ -1,9 +1,9 @@
 ---
 title: Surface Area to Volume Ratio Explorer
 description: Interactive p5.js MicroSim for surface area to volume ratio explorer.
-image: /sims/surface-area-volume-ratio/surface-area-volume-ratio.png
-og:image: /sims/surface-area-volume-ratio/surface-area-volume-ratio.png
-twitter:image: /sims/surface-area-volume-ratio/surface-area-volume-ratio.png
+image: sims/surface-area-volume-ratio/surface-area-volume-ratio.png
+og:image: sims/surface-area-volume-ratio/surface-area-volume-ratio.png
+twitter:image: sims/surface-area-volume-ratio/surface-area-volume-ratio.png
 social:
    cards: false
 quality_score: 0

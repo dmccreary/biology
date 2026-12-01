@@ -1,9 +1,9 @@
 ---
 title: Temperature and pH Effects on Enzyme Activity
 description: Explore how changes in temperature, pH, and thermostability reshape enzyme activity curves and reveal the molecular causes of activity loss.
-image: /sims/enzyme-activity-explorer/enzyme-activity-explorer.png
-og:image: /sims/enzyme-activity-explorer/enzyme-activity-explorer.png
-twitter:image: /sims/enzyme-activity-explorer/enzyme-activity-explorer.png
+image: sims/enzyme-activity-explorer/enzyme-activity-explorer.png
+og:image: sims/enzyme-activity-explorer/enzyme-activity-explorer.png
+twitter:image: sims/enzyme-activity-explorer/enzyme-activity-explorer.png
 social:
    cards: false
 quality_score: 90

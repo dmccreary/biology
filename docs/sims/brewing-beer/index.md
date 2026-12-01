@@ -1,9 +1,9 @@
 ---
 title: Brewing Beer Process Explorer
 description: Interactive MicroSim that walks through the five key biochemical steps of brewing fermentation.
-image: /sims/brewing-beer/brewing-beer.png
-og:image: /sims/brewing-beer/brewing-beer.png
-twitter:image: /sims/brewing-beer/brewing-beer.png
+image: sims/brewing-beer/brewing-beer.png
+og:image: sims/brewing-beer/brewing-beer.png
+twitter:image: sims/brewing-beer/brewing-beer.png
 social:
    cards: false
 quality_score: 0

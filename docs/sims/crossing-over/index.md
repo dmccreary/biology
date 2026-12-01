@@ -1,9 +1,9 @@
 ---
 title: Crossing Over Visualization
 description: Interactive step-through p5.js MicroSim showing how crossing over during prophase I generates recombinant chromatids with novel allele combinations.
-image: /sims/crossing-over/crossing-over.png
-og:image: /sims/crossing-over/crossing-over.png
-twitter:image: /sims/crossing-over/crossing-over.png
+image: sims/crossing-over/crossing-over.png
+og:image: sims/crossing-over/crossing-over.png
+twitter:image: sims/crossing-over/crossing-over.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Protein Structure Levels Explorer
 description: Interactive explorer showing the four levels of protein structure — primary, secondary, tertiary, and quaternary — with hover descriptions of stabilizing forces and college placement Biology exam tips.
-image: /sims/protein-structure-levels/protein-structure-levels.png
-og:image: /sims/protein-structure-levels/protein-structure-levels.png
-twitter:image: /sims/protein-structure-levels/protein-structure-levels.png
+image: sims/protein-structure-levels/protein-structure-levels.png
+og:image: sims/protein-structure-levels/protein-structure-levels.png
+twitter:image: sims/protein-structure-levels/protein-structure-levels.png
 social:
    cards: false
 ---

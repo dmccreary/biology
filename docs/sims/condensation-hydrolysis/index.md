@@ -1,9 +1,9 @@
 ---
 title: Condensation and Hydrolysis Reaction Simulator
 description: Interactive p5.js MicroSim showing how monomers join via condensation (dehydration synthesis) and separate via hydrolysis, with water molecule tracking and energy indicators.
-image: /sims/condensation-hydrolysis/condensation-hydrolysis.png
-og:image: /sims/condensation-hydrolysis/condensation-hydrolysis.png
-twitter:image: /sims/condensation-hydrolysis/condensation-hydrolysis.png
+image: sims/condensation-hydrolysis/condensation-hydrolysis.png
+og:image: sims/condensation-hydrolysis/condensation-hydrolysis.png
+twitter:image: sims/condensation-hydrolysis/condensation-hydrolysis.png
 social:
    cards: false
 quality_score: 0

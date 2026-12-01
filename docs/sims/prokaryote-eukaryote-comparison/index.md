@@ -1,9 +1,9 @@
 ---
 title: Prokaryote vs. Eukaryote Cell Comparison
 description: Interactive diagram comparing prokaryotic and eukaryotic cell structures with labeled callouts, explore and quiz modes, and college placement Biology exam tips.
-image: /sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
-og:image: /sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
-twitter:image: /sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
+image: sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
+og:image: sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
+twitter:image: sims/prokaryote-eukaryote-comparison/prokaryote-eukaryote-comparison.png
 social:
    cards: false
 ---

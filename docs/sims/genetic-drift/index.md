@@ -1,9 +1,9 @@
 ---
 title: Genetic Drift Simulator
 description: Stochastic simulation of genetic drift showing allele frequency changes over generations with adjustable population size, initial allele frequency, number of generations, and number of trials overlaid on a single chart, plus bottleneck event simulation.
-image: /sims/genetic-drift/genetic-drift.png
-og:image: /sims/genetic-drift/genetic-drift.png
-twitter:image: /sims/genetic-drift/genetic-drift.png
+image: sims/genetic-drift/genetic-drift.png
+og:image: sims/genetic-drift/genetic-drift.png
+twitter:image: sims/genetic-drift/genetic-drift.png
 social:
    cards: false
 quality_score: 0

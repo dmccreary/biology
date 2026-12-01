@@ -1,9 +1,9 @@
 ---
 title: Lactic Acid Fermentation Explorer
 description: Interactive MicroSim focusing on the lactic acid fermentation pathway.
-image: /sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
-og:image: /sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
-twitter:image: /sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
+image: sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
+og:image: sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
+twitter:image: sims/lactic-fermentation-explorer/lactic-fermentation-explorer.png
 social:
    cards: false
 quality_score: 0

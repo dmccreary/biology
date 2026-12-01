@@ -1,9 +1,9 @@
 ---
 title: Speciation Pathways Comparison
 description: Side-by-side step-through comparison of allopatric (geographic barrier) and sympatric (polyploidy/niche shift) speciation in 5 synchronized stages, with gene flow indicators and quiz mode asking students to predict gene flow at each step.
-image: /sims/speciation-pathways/speciation-pathways.png
-og:image: /sims/speciation-pathways/speciation-pathways.png
-twitter:image: /sims/speciation-pathways/speciation-pathways.png
+image: sims/speciation-pathways/speciation-pathways.png
+og:image: sims/speciation-pathways/speciation-pathways.png
+twitter:image: sims/speciation-pathways/speciation-pathways.png
 social:
    cards: false
 quality_score: 0

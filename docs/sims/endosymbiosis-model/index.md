@@ -1,9 +1,9 @@
 ---
 title: Endosymbiosis Model
 description: Step-through visualization of endosymbiotic theory showing the engulfment of aerobic bacteria (becoming mitochondria) and cyanobacteria (becoming chloroplasts), with evidence cards and double membrane highlighting at each stage.
-image: /sims/endosymbiosis-model/endosymbiosis-model.png
-og:image: /sims/endosymbiosis-model/endosymbiosis-model.png
-twitter:image: /sims/endosymbiosis-model/endosymbiosis-model.png
+image: sims/endosymbiosis-model/endosymbiosis-model.png
+og:image: sims/endosymbiosis-model/endosymbiosis-model.png
+twitter:image: sims/endosymbiosis-model/endosymbiosis-model.png
 social:
    cards: false
 quality_score: 0

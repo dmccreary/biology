@@ -1,9 +1,9 @@
 ---
 title: ATP Yield Calculator
 description: Interactive p5.js MicroSim that compares ATP yield from each stage of cellular respiration.
-image: /sims/atp-yield-calculator/atp-yield-calculator.png
-og:image: /sims/atp-yield-calculator/atp-yield-calculator.png
-twitter:image: /sims/atp-yield-calculator/atp-yield-calculator.png
+image: sims/atp-yield-calculator/atp-yield-calculator.png
+og:image: sims/atp-yield-calculator/atp-yield-calculator.png
+twitter:image: sims/atp-yield-calculator/atp-yield-calculator.png
 social:
    cards: false
 quality_score: 88

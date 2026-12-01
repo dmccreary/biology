@@ -1,9 +1,9 @@
 ---
 title: Selection Modes Visualizer
 description: Animated Chart.js visualization showing how stabilizing, directional, and disruptive selection change a phenotype distribution over 30 generations, with fitness zones, original distribution overlay, and speed control.
-image: /sims/selection-modes/selection-modes.png
-og:image: /sims/selection-modes/selection-modes.png
-twitter:image: /sims/selection-modes/selection-modes.png
+image: sims/selection-modes/selection-modes.png
+og:image: sims/selection-modes/selection-modes.png
+twitter:image: sims/selection-modes/selection-modes.png
 social:
    cards: false
 quality_score: 0

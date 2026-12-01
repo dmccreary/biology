@@ -1,9 +1,9 @@
 ---
 title: Comparative Anatomy Explorer
 description: Interactive MicroSim comparing vertebrate forelimb homology across five species, with bone highlighting and a classification quiz for homologous, analogous, and vestigial structures.
-image: /sims/comparative-anatomy/comparative-anatomy.png
-og:image: /sims/comparative-anatomy/comparative-anatomy.png
-twitter:image: /sims/comparative-anatomy/comparative-anatomy.png
+image: sims/comparative-anatomy/comparative-anatomy.png
+og:image: sims/comparative-anatomy/comparative-anatomy.png
+twitter:image: sims/comparative-anatomy/comparative-anatomy.png
 social:
    cards: false
 ---

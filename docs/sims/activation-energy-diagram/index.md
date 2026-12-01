@@ -1,9 +1,9 @@
 ---
 title: Activation Energy and Reaction Coordinate
 description: Interactive p5.js MicroSim for activation energy and reaction coordinate.
-image: /sims/activation-energy-diagram/activation-energy-diagram.png
-og:image: /sims/activation-energy-diagram/activation-energy-diagram.png
-twitter:image: /sims/activation-energy-diagram/activation-energy-diagram.png
+image: sims/activation-energy-diagram/activation-energy-diagram.png
+og:image: sims/activation-energy-diagram/activation-energy-diagram.png
+twitter:image: sims/activation-energy-diagram/activation-energy-diagram.png
 social:
    cards: false
 quality_score: 0

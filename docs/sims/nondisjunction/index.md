@@ -1,9 +1,9 @@
 ---
 title: Nondisjunction in Meiosis Visualizer
 description: Interactive step-through comparison of normal meiosis, nondisjunction in meiosis I, and nondisjunction in meiosis II showing chromosome segregation errors and resulting gamete compositions.
-image: /sims/nondisjunction/nondisjunction.png
-og:image: /sims/nondisjunction/nondisjunction.png
-twitter:image: /sims/nondisjunction/nondisjunction.png
+image: sims/nondisjunction/nondisjunction.png
+og:image: sims/nondisjunction/nondisjunction.png
+twitter:image: sims/nondisjunction/nondisjunction.png
 social:
    cards: false
 quality_score: 0

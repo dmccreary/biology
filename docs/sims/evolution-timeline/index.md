@@ -1,9 +1,9 @@
 ---
 title: Timeline of Evolutionary Thought
 description: Interactive timeline showing key scientists and publications in the history of evolutionary thought, from Linnaeus (1735) to the Human Genome Project (2003).
-image: /sims/evolution-timeline/evolution-timeline.png
-og:image: /sims/evolution-timeline/evolution-timeline.png
-twitter:image: /sims/evolution-timeline/evolution-timeline.png
+image: sims/evolution-timeline/evolution-timeline.png
+og:image: sims/evolution-timeline/evolution-timeline.png
+twitter:image: sims/evolution-timeline/evolution-timeline.png
 social:
    cards: false
 ---

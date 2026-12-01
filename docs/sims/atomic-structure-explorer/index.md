@@ -1,9 +1,9 @@
 ---
 title: Atomic Structure Explorer
 description: Interactive Bohr atom diagram for the six biological elements (H, C, N, O, P, S) showing electron shells, valence electrons, and bonding capacity.
-image: /biology/sims/atomic-structure-explorer/atomic-structure-explorer.png
-og:image: /biology/sims/atomic-structure-explorer/atomic-structure-explorer.png
-twitter:image: /biology/sims/atomic-structure-explorer/atomic-structure-explorer.png
+image: sims/atomic-structure-explorer/atomic-structure-explorer.png
+og:image: sims/atomic-structure-explorer/atomic-structure-explorer.png
+twitter:image: sims/atomic-structure-explorer/atomic-structure-explorer.png
 social:
    cards: false
 ---

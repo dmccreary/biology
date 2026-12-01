@@ -1,9 +1,9 @@
 ---
 title: Cell Cycle Checkpoint Control
 description: Interactive p5.js MicroSim showing how cyclin-CDK complexes and checkpoint proteins regulate cell cycle progression.
-image: /sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
-og:image: /sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
-twitter:image: /sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
+image: sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
+og:image: sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
+twitter:image: sims/cell-cycle-checkpoints/cell-cycle-checkpoints.png
 social:
    cards: false
 quality_score: 0

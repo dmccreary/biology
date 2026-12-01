@@ -1,9 +1,9 @@
 ---
 title: Fermentation Comparison Matrix
 description: Interactive MicroSim comparing lactic and alcoholic fermentation features.
-image: /sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
-og:image: /sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
-twitter:image: /sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
+image: sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
+og:image: sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
+twitter:image: sims/fermentation-comparison-matrix/fermentation-comparison-matrix.png
 social:
    cards: false
 quality_score: 0

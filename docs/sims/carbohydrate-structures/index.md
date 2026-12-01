@@ -1,9 +1,9 @@
 ---
 title: Carbohydrate Structures Explorer
 description: Interactive p5.js MicroSim for carbohydrate structures explorer.
-image: /sims/carbohydrate-structures/carbohydrate-structures.png
-og:image: /sims/carbohydrate-structures/carbohydrate-structures.png
-twitter:image: /sims/carbohydrate-structures/carbohydrate-structures.png
+image: sims/carbohydrate-structures/carbohydrate-structures.png
+og:image: sims/carbohydrate-structures/carbohydrate-structures.png
+twitter:image: sims/carbohydrate-structures/carbohydrate-structures.png
 social:
    cards: false
 quality_score: 0

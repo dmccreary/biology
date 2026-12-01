@@ -1,9 +1,9 @@
 ---
 title: Calvin Cycle Simulator
 description: Interactive p5.js MicroSim for calvin cycle simulator.
-image: /sims/calvin-cycle-simulator/calvin-cycle-simulator.png
-og:image: /sims/calvin-cycle-simulator/calvin-cycle-simulator.png
-twitter:image: /sims/calvin-cycle-simulator/calvin-cycle-simulator.png
+image: sims/calvin-cycle-simulator/calvin-cycle-simulator.png
+og:image: sims/calvin-cycle-simulator/calvin-cycle-simulator.png
+twitter:image: sims/calvin-cycle-simulator/calvin-cycle-simulator.png
 social:
    cards: false
 quality_score: 0

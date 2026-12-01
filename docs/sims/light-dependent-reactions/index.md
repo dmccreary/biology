@@ -1,9 +1,9 @@
 ---
 title: Light-Dependent Reactions (Z-Scheme)
 description: Interactive step-through MicroSim showing electron flow through the Z-scheme of photosynthesis, from water splitting through PSII and PSI to NADPH and ATP production.
-image: /sims/light-dependent-reactions/light-dependent-reactions.png
-og:image: /sims/light-dependent-reactions/light-dependent-reactions.png
-twitter:image: /sims/light-dependent-reactions/light-dependent-reactions.png
+image: sims/light-dependent-reactions/light-dependent-reactions.png
+og:image: sims/light-dependent-reactions/light-dependent-reactions.png
+twitter:image: sims/light-dependent-reactions/light-dependent-reactions.png
 social:
    cards: false
 ---

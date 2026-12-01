@@ -2,6 +2,8 @@
 title: Biology - An Interactive Course
 description: A rigorous, college-level Biology intelligent textbook for advanced high school students preparing for exams that provide college credit. Covers evolution, cellular energetics, genetics, gene expression, and ecology.
 image: img/cover.png
+social:
+  cards: false
 ---
 
 # Biology: An Interactive Course

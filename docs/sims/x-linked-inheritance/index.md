@@ -1,9 +1,9 @@
 ---
 title: X-Linked Inheritance Simulator
 description: Interactive simulator showing X-linked inheritance patterns with Punnett squares and offspring phenotype tallies for color blindness, hemophilia, and Duchenne muscular dystrophy.
-image: /sims/x-linked-inheritance/x-linked-inheritance.png
-og:image: /sims/x-linked-inheritance/x-linked-inheritance.png
-twitter:image: /sims/x-linked-inheritance/x-linked-inheritance.png
+image: sims/x-linked-inheritance/x-linked-inheritance.png
+og:image: sims/x-linked-inheritance/x-linked-inheritance.png
+twitter:image: sims/x-linked-inheritance/x-linked-inheritance.png
 social:
    cards: false
 quality_score: 0

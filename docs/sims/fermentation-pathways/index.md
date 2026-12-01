@@ -1,9 +1,9 @@
 ---
 title: Fermentation Pathways Comparison
 description: Interactive step-through MicroSim comparing lactic acid and alcoholic fermentation pathways, showing glycolysis, NAD+ recycling, ATP yield, and organism examples.
-image: /sims/fermentation-pathways/fermentation-pathways.png
-og:image: /sims/fermentation-pathways/fermentation-pathways.png
-twitter:image: /sims/fermentation-pathways/fermentation-pathways.png
+image: sims/fermentation-pathways/fermentation-pathways.png
+og:image: sims/fermentation-pathways/fermentation-pathways.png
+twitter:image: sims/fermentation-pathways/fermentation-pathways.png
 social:
    cards: false
 ---

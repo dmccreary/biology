@@ -1,9 +1,9 @@
 ---
 title: Functional Groups Explorer
 description: Interactive p5.js MicroSim for functional groups explorer.
-image: /sims/functional-groups-explorer/functional-groups-explorer.png
-og:image: /sims/functional-groups-explorer/functional-groups-explorer.png
-twitter:image: /sims/functional-groups-explorer/functional-groups-explorer.png
+image: sims/functional-groups-explorer/functional-groups-explorer.png
+og:image: sims/functional-groups-explorer/functional-groups-explorer.png
+twitter:image: sims/functional-groups-explorer/functional-groups-explorer.png
 social:
    cards: false
 quality_score: 0

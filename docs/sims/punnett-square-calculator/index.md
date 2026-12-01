@@ -1,9 +1,9 @@
 ---
 title: Interactive Punnett Square Calculator
 description: Compare monohybrid and dihybrid crosses, animate Punnett cells, and read running genotype/phenotype ratios.
-image: /sims/punnett-square-calculator/punnett-square-calculator.png
-og:image: /sims/punnett-square-calculator/punnett-square-calculator.png
-twitter:image: /sims/punnett-square-calculator/punnett-square-calculator.png
+image: sims/punnett-square-calculator/punnett-square-calculator.png
+og:image: sims/punnett-square-calculator/punnett-square-calculator.png
+twitter:image: sims/punnett-square-calculator/punnett-square-calculator.png
 social:
    cards: false
 quality_score: 0

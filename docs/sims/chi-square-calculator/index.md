@@ -1,9 +1,9 @@
 ---
 title: Chi-Square Test Calculator
 description: Interactive step-by-step calculator for the chi-square statistical test, showing all computation stages and an accept/reject decision for college placement Biology genetic cross data.
-image: /sims/chi-square-calculator/chi-square-calculator.png
-og:image: /sims/chi-square-calculator/chi-square-calculator.png
-twitter:image: /sims/chi-square-calculator/chi-square-calculator.png
+image: sims/chi-square-calculator/chi-square-calculator.png
+og:image: sims/chi-square-calculator/chi-square-calculator.png
+twitter:image: sims/chi-square-calculator/chi-square-calculator.png
 social:
    cards: false
 ---

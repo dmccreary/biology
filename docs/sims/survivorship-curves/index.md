@@ -1,9 +1,9 @@
 ---
 title: Survivorship Curves Comparator
 description: Semi-log Chart.js visualization of Type I, II, and III survivorship curves with a drag-and-drop organism classification activity where students match 9 organisms to their correct curve type.
-image: /sims/survivorship-curves/survivorship-curves.png
-og:image: /sims/survivorship-curves/survivorship-curves.png
-twitter:image: /sims/survivorship-curves/survivorship-curves.png
+image: sims/survivorship-curves/survivorship-curves.png
+og:image: sims/survivorship-curves/survivorship-curves.png
+twitter:image: sims/survivorship-curves/survivorship-curves.png
 social:
    cards: false
 quality_score: 0

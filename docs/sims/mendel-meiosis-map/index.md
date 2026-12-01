@@ -1,9 +1,9 @@
 ---
 title: Mendel-to-Meiosis Concept Map
 description: Interactive concept map showing the connections between meiotic events and Mendelian inheritance principles using vis-network.
-image: /sims/mendel-meiosis-map/mendel-meiosis-map.png
-og:image: /sims/mendel-meiosis-map/mendel-meiosis-map.png
-twitter:image: /sims/mendel-meiosis-map/mendel-meiosis-map.png
+image: sims/mendel-meiosis-map/mendel-meiosis-map.png
+og:image: sims/mendel-meiosis-map/mendel-meiosis-map.png
+twitter:image: sims/mendel-meiosis-map/mendel-meiosis-map.png
 social:
    cards: false
 quality_score: 0

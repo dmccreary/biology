@@ -2,6 +2,8 @@
 title: Neuron Structure
 description: A interactive diagram with callouts and a quiz that covers the thirteen key structures of a multipolar motor neuron for use in college placement biology.
 image: sims/neuron-structure/neuron-structure.png
+social:
+  cards: false
 og:image: sims/neuron-structure/neuron-structure.png
 ---
 # Neuron Structure

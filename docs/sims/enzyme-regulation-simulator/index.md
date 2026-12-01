@@ -1,9 +1,9 @@
 ---
 title: Enzyme Regulation Simulator
 description: Explore how different inhibition mechanisms reshape enzyme kinetics in real time.
-image: /sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
-og:image: /sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
-twitter:image: /sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
+image: sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
+og:image: sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
+twitter:image: sims/enzyme-regulation-simulator/enzyme-regulation-simulator.png
 social:
    cards: false
 quality_score: 88

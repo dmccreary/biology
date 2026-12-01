@@ -1,9 +1,9 @@
 ---
 title: Chemical Bond Visualizer
 description: Interactive p5.js MicroSim for chemical bond visualizer.
-image: /sims/chemical-bond-visualizer/chemical-bond-visualizer.png
-og:image: /sims/chemical-bond-visualizer/chemical-bond-visualizer.png
-twitter:image: /sims/chemical-bond-visualizer/chemical-bond-visualizer.png
+image: sims/chemical-bond-visualizer/chemical-bond-visualizer.png
+og:image: sims/chemical-bond-visualizer/chemical-bond-visualizer.png
+twitter:image: sims/chemical-bond-visualizer/chemical-bond-visualizer.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Meiosis Stages Explorer
 description: Interactive diagram overlay showing all stages of meiosis I and meiosis II with explore and quiz modes.
-image: /sims/meiosis-stages/meiosis-stages.png
-og:image: /sims/meiosis-stages/meiosis-stages.png
-twitter:image: /sims/meiosis-stages/meiosis-stages.png
+image: sims/meiosis-stages/meiosis-stages.png
+og:image: sims/meiosis-stages/meiosis-stages.png
+twitter:image: sims/meiosis-stages/meiosis-stages.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Buffer Action Simulator
 description: Interactive p5.js MicroSim for buffer action simulator.
-image: /sims/buffer-action-simulator/buffer-action-simulator.png
-og:image: /sims/buffer-action-simulator/buffer-action-simulator.png
-twitter:image: /sims/buffer-action-simulator/buffer-action-simulator.png
+image: sims/buffer-action-simulator/buffer-action-simulator.png
+og:image: sims/buffer-action-simulator/buffer-action-simulator.png
+twitter:image: sims/buffer-action-simulator/buffer-action-simulator.png
 social:
    cards: false
 quality_score: 0

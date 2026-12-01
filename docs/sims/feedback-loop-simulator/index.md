@@ -1,9 +1,9 @@
 ---
 title: Feedback Loop Simulator
 description: Compare negative and positive feedback loops with an interactive causal loop diagram and responsive time-series graph.
-image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
-og:image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
-twitter:image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
+image: sims/feedback-loop-simulator/feedback-loop-simulator.png
+og:image: sims/feedback-loop-simulator/feedback-loop-simulator.png
+twitter:image: sims/feedback-loop-simulator/feedback-loop-simulator.png
 social:
    cards: false
 quality_score: 90

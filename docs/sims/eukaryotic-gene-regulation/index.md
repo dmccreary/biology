@@ -1,9 +1,9 @@
 ---
 title: Eukaryotic Gene Regulation Layers
 description: Interactive p5.js MicroSim for exploring the layered checkpoints of eukaryotic gene regulation.
-image: /sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
-og:image: /sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
-twitter:image: /sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
+image: sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
+og:image: sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
+twitter:image: sims/eukaryotic-gene-regulation/eukaryotic-gene-regulation.png
 social:
    cards: false
 quality_score: 90

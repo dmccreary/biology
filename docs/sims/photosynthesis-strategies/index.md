@@ -1,9 +1,9 @@
 ---
 title: C3, C4, and CAM Photosynthesis Comparison
 description: Interactive p5.js MicroSim comparing the three photosynthetic carbon fixation strategies — C3, C4 (Kranz anatomy), and CAM (temporal separation) — with climate suitability sliders.
-image: /sims/photosynthesis-strategies/photosynthesis-strategies.png
-og:image: /sims/photosynthesis-strategies/photosynthesis-strategies.png
-twitter:image: /sims/photosynthesis-strategies/photosynthesis-strategies.png
+image: sims/photosynthesis-strategies/photosynthesis-strategies.png
+og:image: sims/photosynthesis-strategies/photosynthesis-strategies.png
+twitter:image: sims/photosynthesis-strategies/photosynthesis-strategies.png
 social:
    cards: false
 ---

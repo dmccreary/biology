@@ -1,9 +1,9 @@
 ---
 title: Krebs Cycle Explorer
 description: Interactive step-through MicroSim of the Krebs (citric acid) cycle showing all 8 intermediates, reaction products, and a running tally of CO₂, NADH, FADH₂, and ATP.
-image: /sims/krebs-cycle-explorer/krebs-cycle-explorer.png
-og:image: /sims/krebs-cycle-explorer/krebs-cycle-explorer.png
-twitter:image: /sims/krebs-cycle-explorer/krebs-cycle-explorer.png
+image: sims/krebs-cycle-explorer/krebs-cycle-explorer.png
+og:image: sims/krebs-cycle-explorer/krebs-cycle-explorer.png
+twitter:image: sims/krebs-cycle-explorer/krebs-cycle-explorer.png
 social:
    cards: false
 quality_score: 0

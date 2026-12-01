@@ -1,9 +1,9 @@
 ---
 title: Test Cross Simulator
 description: Interactive p5.js MicroSim where students perform test crosses to determine an unknown genotype by generating offspring and analyzing statistical patterns.
-image: /sims/test-cross-simulator/test-cross-simulator.png
-og:image: /sims/test-cross-simulator/test-cross-simulator.png
-twitter:image: /sims/test-cross-simulator/test-cross-simulator.png
+image: sims/test-cross-simulator/test-cross-simulator.png
+og:image: sims/test-cross-simulator/test-cross-simulator.png
+twitter:image: sims/test-cross-simulator/test-cross-simulator.png
 social:
    cards: false
 ---

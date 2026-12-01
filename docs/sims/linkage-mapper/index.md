@@ -1,9 +1,9 @@
 ---
 title: Genetic Linkage and Recombination Mapper
 description: Interactive tool for calculating recombination frequencies from test cross data and constructing a genetic linkage map showing relative gene positions on a chromosome.
-image: /sims/linkage-mapper/linkage-mapper.png
-og:image: /sims/linkage-mapper/linkage-mapper.png
-twitter:image: /sims/linkage-mapper/linkage-mapper.png
+image: sims/linkage-mapper/linkage-mapper.png
+og:image: sims/linkage-mapper/linkage-mapper.png
+twitter:image: sims/linkage-mapper/linkage-mapper.png
 social:
    cards: false
 quality_score: 0

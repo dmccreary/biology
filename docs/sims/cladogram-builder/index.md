@@ -1,9 +1,9 @@
 ---
 title: Interactive Cladogram Builder
 description: Drag-and-drop cladogram builder where students place species on a phylogenetic tree based on shared derived characters (synapomorphies) shown in a character matrix, with answer checking and hints.
-image: /sims/cladogram-builder/cladogram-builder.png
-og:image: /sims/cladogram-builder/cladogram-builder.png
-twitter:image: /sims/cladogram-builder/cladogram-builder.png
+image: sims/cladogram-builder/cladogram-builder.png
+og:image: sims/cladogram-builder/cladogram-builder.png
+twitter:image: sims/cladogram-builder/cladogram-builder.png
 social:
    cards: false
 quality_score: 0

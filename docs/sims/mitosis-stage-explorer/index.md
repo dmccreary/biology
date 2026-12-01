@@ -1,9 +1,9 @@
 ---
 title: Mitosis Stage Explorer
 description: Interactive diagram overlay showing the five stages of mitosis with explore and quiz modes.
-image: /sims/mitosis-stage-explorer/mitosis-stage-explorer.png
-og:image: /sims/mitosis-stage-explorer/mitosis-stage-explorer.png
-twitter:image: /sims/mitosis-stage-explorer/mitosis-stage-explorer.png
+image: sims/mitosis-stage-explorer/mitosis-stage-explorer.png
+og:image: sims/mitosis-stage-explorer/mitosis-stage-explorer.png
+twitter:image: sims/mitosis-stage-explorer/mitosis-stage-explorer.png
 social:
    cards: false
 ---

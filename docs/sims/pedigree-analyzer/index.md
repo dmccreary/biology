@@ -1,9 +1,9 @@
 ---
 title: Interactive Pedigree Analyzer
 description: Quiz-style pedigree analysis tool where students classify 12 pre-built pedigrees by inheritance mode (autosomal dominant, autosomal recessive, X-linked recessive, X-linked dominant) with immediate feedback and genotype reveal.
-image: /sims/pedigree-analyzer/pedigree-analyzer.png
-og:image: /sims/pedigree-analyzer/pedigree-analyzer.png
-twitter:image: /sims/pedigree-analyzer/pedigree-analyzer.png
+image: sims/pedigree-analyzer/pedigree-analyzer.png
+og:image: sims/pedigree-analyzer/pedigree-analyzer.png
+twitter:image: sims/pedigree-analyzer/pedigree-analyzer.png
 social:
    cards: false
 quality_score: 0

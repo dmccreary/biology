@@ -2,6 +2,8 @@
 title: Gregor the Tree Frog Mascot Test
 description: This test page shows all mascot images as well as the admonition styles for our pedagogical agent, Gregor the Tree Frog.
 image: img/mascot/welcome.png
+social:
+  cards: false
 og:image: img/mascot/welcome.png
 ---
 # Gregor the Tree Frog - Mascot Test

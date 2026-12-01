@@ -1,9 +1,9 @@
 ---
 title: Cell Junctions Explorer
 description: Interactive diagram comparing four types of cell junctions — tight junctions, desmosomes, gap junctions, and plasmodesmata — with structural details and college placement exam tips.
-image: /sims/cell-junctions-explorer/cell-junctions-explorer.png
-og:image: /sims/cell-junctions-explorer/cell-junctions-explorer.png
-twitter:image: /sims/cell-junctions-explorer/cell-junctions-explorer.png
+image: sims/cell-junctions-explorer/cell-junctions-explorer.png
+og:image: sims/cell-junctions-explorer/cell-junctions-explorer.png
+twitter:image: sims/cell-junctions-explorer/cell-junctions-explorer.png
 social:
    cards: false
 quality_score: 0

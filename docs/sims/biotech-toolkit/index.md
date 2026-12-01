@@ -1,9 +1,9 @@
 ---
 title: Biotechnology Toolkit Workflow
 description: Interactive Mermaid workflow diagram comparing gene cloning and CRISPR gene editing pipelines, showing how biotechnology tools connect in experimental workflows.
-image: /sims/biotech-toolkit/biotech-toolkit.png
-og:image: /sims/biotech-toolkit/biotech-toolkit.png
-twitter:image: /sims/biotech-toolkit/biotech-toolkit.png
+image: sims/biotech-toolkit/biotech-toolkit.png
+og:image: sims/biotech-toolkit/biotech-toolkit.png
+twitter:image: sims/biotech-toolkit/biotech-toolkit.png
 social:
    cards: false
 ---

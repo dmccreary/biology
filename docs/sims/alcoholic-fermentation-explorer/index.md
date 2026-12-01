@@ -1,9 +1,9 @@
 ---
 title: Alcoholic Fermentation Explorer
 description: Interactive MicroSim focusing on alcoholic fermentation in yeast and plants.
-image: /sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
-og:image: /sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
-twitter:image: /sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
+image: sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
+og:image: sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
+twitter:image: sims/alcoholic-fermentation-explorer/alcoholic-fermentation-explorer.png
 social:
    cards: false
 quality_score: 0

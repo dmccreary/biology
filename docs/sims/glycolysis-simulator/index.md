@@ -1,9 +1,9 @@
 ---
 title: Glycolysis Pathway Simulator
 description: Interactive p5.js MicroSim that walks through all ten steps of glycolysis with investment/payoff highlighting and reaction tooltips.
-image: /sims/glycolysis-simulator/glycolysis-simulator.png
-og:image: /sims/glycolysis-simulator/glycolysis-simulator.png
-twitter:image: /sims/glycolysis-simulator/glycolysis-simulator.png
+image: sims/glycolysis-simulator/glycolysis-simulator.png
+og:image: sims/glycolysis-simulator/glycolysis-simulator.png
+twitter:image: sims/glycolysis-simulator/glycolysis-simulator.png
 social:
    cards: false
 quality_score: 88

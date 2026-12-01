@@ -1,9 +1,9 @@
 ---
 title: Enzyme Kinetics Explorer
 description: Interactive p5.js MicroSim for visualizing Michaelis-Menten kinetics and inhibitor effects.
-image: /sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
-og:image: /sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
-twitter:image: /sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
+image: sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
+og:image: sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
+twitter:image: sims/enzyme-kinetics-explorer/enzyme-kinetics-explorer.png
 social:
    cards: false
 quality_score: 85

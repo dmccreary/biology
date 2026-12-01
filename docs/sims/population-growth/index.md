@@ -1,9 +1,9 @@
 ---
 title: Population Growth Model Explorer
 description: Interactive Chart.js visualization comparing exponential and logistic population growth models with adjustable r, K, and N₀ parameters, carrying capacity line, overshoot mode, and data table.
-image: /sims/population-growth/population-growth.png
-og:image: /sims/population-growth/population-growth.png
-twitter:image: /sims/population-growth/population-growth.png
+image: sims/population-growth/population-growth.png
+og:image: sims/population-growth/population-growth.png
+twitter:image: sims/population-growth/population-growth.png
 social:
    cards: false
 quality_score: 0

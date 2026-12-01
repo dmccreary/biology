@@ -1,7 +1,9 @@
 ---
 title: Blood Type Explorer
 description: Quick calculator that lets students explore which ABO blood types can result from different parental combinations.
-image: /sims/blood-type-explorer/blood-type-explorer.png
+image: sims/blood-type-explorer/blood-type-explorer.png
+social:
+  cards: false
 quality_score: 0
 ---
 

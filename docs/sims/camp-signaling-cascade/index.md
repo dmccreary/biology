@@ -1,9 +1,9 @@
 ---
 title: cAMP Signaling Cascade
 description: Interactive step-through MicroSim tracing the GPCR-cAMP-PKA signal transduction pathway from epinephrine binding to cellular response, with signal amplification counter and phosphodiesterase toggle.
-image: /sims/camp-signaling-cascade/camp-signaling-cascade.png
-og:image: /sims/camp-signaling-cascade/camp-signaling-cascade.png
-twitter:image: /sims/camp-signaling-cascade/camp-signaling-cascade.png
+image: sims/camp-signaling-cascade/camp-signaling-cascade.png
+og:image: sims/camp-signaling-cascade/camp-signaling-cascade.png
+twitter:image: sims/camp-signaling-cascade/camp-signaling-cascade.png
 social:
    cards: false
 ---

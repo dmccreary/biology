@@ -1,9 +1,9 @@
 ---
 title: Polygenic Trait Distribution Visualizer
 description: Interactive Chart.js visualization showing how increasing the number of contributing genes transforms a discrete phenotype distribution into a continuous bell curve.
-image: /sims/polygenic-distribution/polygenic-distribution.png
-og:image: /sims/polygenic-distribution/polygenic-distribution.png
-twitter:image: /sims/polygenic-distribution/polygenic-distribution.png
+image: sims/polygenic-distribution/polygenic-distribution.png
+og:image: sims/polygenic-distribution/polygenic-distribution.png
+twitter:image: sims/polygenic-distribution/polygenic-distribution.png
 social:
    cards: false
 quality_score: 0

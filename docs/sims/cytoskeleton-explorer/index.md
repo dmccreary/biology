@@ -1,9 +1,9 @@
 ---
 title: Cytoskeleton Component Explorer
 description: Interactive diagram comparing the three major cytoskeletal filament types — microfilaments, microtubules, and intermediate filaments — with structural details and motor proteins.
-image: /sims/cytoskeleton-explorer/cytoskeleton-explorer.png
-og:image: /sims/cytoskeleton-explorer/cytoskeleton-explorer.png
-twitter:image: /sims/cytoskeleton-explorer/cytoskeleton-explorer.png
+image: sims/cytoskeleton-explorer/cytoskeleton-explorer.png
+og:image: sims/cytoskeleton-explorer/cytoskeleton-explorer.png
+twitter:image: sims/cytoskeleton-explorer/cytoskeleton-explorer.png
 social:
    cards: false
 quality_score: 0

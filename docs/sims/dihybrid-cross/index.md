@@ -1,9 +1,9 @@
 ---
 title: Dihybrid Cross Outcome Visualizer
 description: Interactive Chart.js MicroSim showing a 4x4 Punnett square and phenotype bar chart for dihybrid crosses with configurable parent genotypes.
-image: /sims/dihybrid-cross/dihybrid-cross.png
-og:image: /sims/dihybrid-cross/dihybrid-cross.png
-twitter:image: /sims/dihybrid-cross/dihybrid-cross.png
+image: sims/dihybrid-cross/dihybrid-cross.png
+og:image: sims/dihybrid-cross/dihybrid-cross.png
+twitter:image: sims/dihybrid-cross/dihybrid-cross.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Species Interactions Web
 description: Interactive vis-network graph showing 14 species connected by 10 ecological interactions (predation, competition, mutualism, commensalism, parasitism) with color-coded edges, hover tooltips, click-to-highlight, and a quiz mode where students classify each interaction type.
-image: /sims/species-interactions/species-interactions.png
-og:image: /sims/species-interactions/species-interactions.png
-twitter:image: /sims/species-interactions/species-interactions.png
+image: sims/species-interactions/species-interactions.png
+og:image: sims/species-interactions/species-interactions.png
+twitter:image: sims/species-interactions/species-interactions.png
 social:
    cards: false
 quality_score: 0

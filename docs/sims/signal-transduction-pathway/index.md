@@ -1,9 +1,9 @@
 ---
 title: Signal Transduction Pathway Overview
 description: Interactive diagram exploring the three stages of cell signaling — reception, transduction, and response — through a GPCR-cAMP pathway.
-image: /sims/signal-transduction-pathway/signal-transduction-pathway.png
-og:image: /sims/signal-transduction-pathway/signal-transduction-pathway.png
-twitter:image: /sims/signal-transduction-pathway/signal-transduction-pathway.png
+image: sims/signal-transduction-pathway/signal-transduction-pathway.png
+og:image: sims/signal-transduction-pathway/signal-transduction-pathway.png
+twitter:image: sims/signal-transduction-pathway/signal-transduction-pathway.png
 social:
    cards: false
 quality_score: 0

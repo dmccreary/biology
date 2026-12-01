@@ -1,9 +1,9 @@
 ---
 title: Mutation Effects Comparator
 description: Interactive side-by-side comparison of original and mutant mRNA sequences showing how silent, missense, nonsense, insertion, and deletion mutations alter codons and amino acids, with frameshift visualization.
-image: /sims/mutation-effects/mutation-effects.png
-og:image: /sims/mutation-effects/mutation-effects.png
-twitter:image: /sims/mutation-effects/mutation-effects.png
+image: sims/mutation-effects/mutation-effects.png
+og:image: sims/mutation-effects/mutation-effects.png
+twitter:image: sims/mutation-effects/mutation-effects.png
 social:
    cards: false
 quality_score: 0

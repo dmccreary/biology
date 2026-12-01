@@ -1,9 +1,9 @@
 ---
 title: Sodium-Potassium Pump Cycle
 description: Interactive diagram of the Na⁺/K⁺-ATPase pump showing ion transport, ATP hydrolysis, and electrochemical gradient formation across the plasma membrane.
-image: /sims/sodium-potassium-pump/sodium-potassium-pump.png
-og:image: /sims/sodium-potassium-pump/sodium-potassium-pump.png
-twitter:image: /sims/sodium-potassium-pump/sodium-potassium-pump.png
+image: sims/sodium-potassium-pump/sodium-potassium-pump.png
+og:image: sims/sodium-potassium-pump/sodium-potassium-pump.png
+twitter:image: sims/sodium-potassium-pump/sodium-potassium-pump.png
 social:
    cards: false
 quality_score: 0

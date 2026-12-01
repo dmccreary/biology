@@ -1,9 +1,9 @@
 ---
 title: Genetic Code Table Explorer
 description: Interactive codon lookup table color-coded by amino acid property (hydrophobic, polar, positive, negative, stop) with mRNA translation input, random sequence generation, and point mutation simulation.
-image: /sims/genetic-code-table/genetic-code-table.png
-og:image: /sims/genetic-code-table/genetic-code-table.png
-twitter:image: /sims/genetic-code-table/genetic-code-table.png
+image: sims/genetic-code-table/genetic-code-table.png
+og:image: sims/genetic-code-table/genetic-code-table.png
+twitter:image: sims/genetic-code-table/genetic-code-table.png
 social:
    cards: false
 quality_score: 0

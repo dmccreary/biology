@@ -1,9 +1,9 @@
 ---
 title: Endomembrane System — Protein Secretion Pathway
 description: Interactive diagram exploring the endomembrane system and the protein secretion pathway from ribosome to extracellular space.
-image: /sims/endomembrane-system/endomembrane-system.png
-og:image: /sims/endomembrane-system/endomembrane-system.png
-twitter:image: /sims/endomembrane-system/endomembrane-system.png
+image: sims/endomembrane-system/endomembrane-system.png
+og:image: sims/endomembrane-system/endomembrane-system.png
+twitter:image: sims/endomembrane-system/endomembrane-system.png
 social:
    cards: false
 quality_score: 0

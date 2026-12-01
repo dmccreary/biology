@@ -1,9 +1,9 @@
 ---
 title: Translation Step-Through Simulator
 description: Step-through visualization of protein translation showing initiation, elongation (codon recognition, peptide bond formation, translocation), and termination with visible A, P, and E ribosomal sites, tRNA anticodons, and growing polypeptide chain.
-image: /sims/translation-simulator/translation-simulator.png
-og:image: /sims/translation-simulator/translation-simulator.png
-twitter:image: /sims/translation-simulator/translation-simulator.png
+image: sims/translation-simulator/translation-simulator.png
+og:image: sims/translation-simulator/translation-simulator.png
+twitter:image: sims/translation-simulator/translation-simulator.png
 social:
    cards: false
 quality_score: 0

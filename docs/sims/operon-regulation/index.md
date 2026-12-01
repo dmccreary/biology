@@ -1,9 +1,9 @@
 ---
 title: Operon Regulation Simulator
 description: Interactive comparison of lac (inducible) and trp (repressible) operon regulation with toggleable environmental conditions (lactose, glucose, tryptophan), visible repressor binding, RNA polymerase activity, and quiz mode for predicting operon state.
-image: /sims/operon-regulation/operon-regulation.png
-og:image: /sims/operon-regulation/operon-regulation.png
-twitter:image: /sims/operon-regulation/operon-regulation.png
+image: sims/operon-regulation/operon-regulation.png
+og:image: sims/operon-regulation/operon-regulation.png
+twitter:image: sims/operon-regulation/operon-regulation.png
 social:
    cards: false
 quality_score: 0

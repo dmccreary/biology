@@ -1,9 +1,9 @@
 ---
 title: Osmosis and Water Potential Simulator
 description: Interactive p5.js MicroSim for osmosis and water potential simulator.
-image: /sims/osmosis-simulator/osmosis-simulator.png
-og:image: /sims/osmosis-simulator/osmosis-simulator.png
-twitter:image: /sims/osmosis-simulator/osmosis-simulator.png
+image: sims/osmosis-simulator/osmosis-simulator.png
+og:image: sims/osmosis-simulator/osmosis-simulator.png
+twitter:image: sims/osmosis-simulator/osmosis-simulator.png
 social:
    cards: false
 quality_score: 86

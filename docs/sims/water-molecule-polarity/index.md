@@ -1,9 +1,9 @@
 ---
 title: Water Molecule Polarity
 description: Step-through interactive visualization revealing water molecule polarity — from bare geometry through partial charges, net dipole, and hydrogen bonds — with a detail panel explaining each layer.
-image: /sims/water-molecule-polarity/water-molecule-polarity.png
-og:image: /sims/water-molecule-polarity/water-molecule-polarity.png
-twitter:image: /sims/water-molecule-polarity/water-molecule-polarity.png
+image: sims/water-molecule-polarity/water-molecule-polarity.png
+og:image: sims/water-molecule-polarity/water-molecule-polarity.png
+twitter:image: sims/water-molecule-polarity/water-molecule-polarity.png
 social:
    cards: false
 quality_score: 0

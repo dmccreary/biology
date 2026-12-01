@@ -1,9 +1,9 @@
 ---
 title: Blood Type Inheritance Explorer
 description: Interactive p5.js MicroSim for blood type inheritance explorer.
-image: /sims/blood-type-inheritance/blood-type-inheritance.png
-og:image: /sims/blood-type-inheritance/blood-type-inheritance.png
-twitter:image: /sims/blood-type-inheritance/blood-type-inheritance.png
+image: sims/blood-type-inheritance/blood-type-inheritance.png
+og:image: sims/blood-type-inheritance/blood-type-inheritance.png
+twitter:image: sims/blood-type-inheritance/blood-type-inheritance.png
 social:
    cards: false
 quality_score: 0

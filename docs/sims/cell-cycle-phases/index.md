@@ -1,9 +1,9 @@
 ---
 title: Cell Cycle Phases Explorer
 description: Interactive p5.js MicroSim for cell cycle phases explorer.
-image: /sims/cell-cycle-phases/cell-cycle-phases.png
-og:image: /sims/cell-cycle-phases/cell-cycle-phases.png
-twitter:image: /sims/cell-cycle-phases/cell-cycle-phases.png
+image: sims/cell-cycle-phases/cell-cycle-phases.png
+og:image: sims/cell-cycle-phases/cell-cycle-phases.png
+twitter:image: sims/cell-cycle-phases/cell-cycle-phases.png
 social:
    cards: false
 quality_score: 0

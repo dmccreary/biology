@@ -1,9 +1,9 @@
 ---
 title: Hardy-Weinberg Equilibrium Calculator
 description: Interactive calculator where students input observed genotype counts (AA, Aa, aa), see allele frequencies (p, q), expected HWE genotype frequencies with bar chart comparison, and a chi-square goodness-of-fit test determining if the population is in equilibrium.
-image: /sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
-og:image: /sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
-twitter:image: /sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
+image: sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
+og:image: sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
+twitter:image: sims/hardy-weinberg-calculator/hardy-weinberg-calculator.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Energy Pyramid Explorer
 description: Interactive p5.js MicroSim that visualizes how energy, biomass, or organism counts cascade through trophic levels.
-image: /sims/energy-pyramid/energy-pyramid.png
-og:image: /sims/energy-pyramid/energy-pyramid.png
-twitter:image: /sims/energy-pyramid/energy-pyramid.png
+image: sims/energy-pyramid/energy-pyramid.png
+og:image: sims/energy-pyramid/energy-pyramid.png
+twitter:image: sims/energy-pyramid/energy-pyramid.png
 social:
    cards: false
 quality_score: 90
